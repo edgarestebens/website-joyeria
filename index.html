@@ -50,20 +50,25 @@
         </div>
         <p>Diseños atemporales que combinan sutileza, carácter y un brillo inolvidable.</p>
       </div>
-      <div class="product-grid">
-        <article class="product-card">
-          <div class="product-image product-one"><span>✦</span></div>
-          <div class="product-info"><h3>Anillo Aurora</h3><p>Baño de oro 18k</p><strong>$189.000</strong></div>
-        </article>
-        <article class="product-card">
-          <div class="product-image product-two"><span>◯</span></div>
-          <div class="product-info"><h3>Collar Celeste</h3><p>Plata esterlina</p><strong>$215.000</strong></div>
-        </article>
-        <article class="product-card">
-          <div class="product-image product-three"><span>◇</span></div>
-          <div class="product-info"><h3>Aretes Alba</h3><p>Baño de oro 18k</p><strong>$149.000</strong></div>
-        </article>
+      <div class="catalog-toolbar" aria-label="Filtrar productos por categoría">
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Todas</button>
+        <button class="filter-button" type="button" data-filter="anillos" aria-pressed="false">Anillos</button>
+        <button class="filter-button" type="button" data-filter="collares" aria-pressed="false">Collares</button>
+        <button class="filter-button" type="button" data-filter="aretes" aria-pressed="false">Aretes</button>
+        <button class="filter-button" type="button" data-filter="pulseras" aria-pressed="false">Pulseras</button>
       </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="anillos"><div class="product-image product-one"><span>✦</span></div><div class="product-info"><h3>Anillo Aurora</h3><p>Baño de oro 18k</p><strong>$189.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Anillo Aurora">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+        <article class="product-card" data-category="collares"><div class="product-image product-two"><span>◯</span></div><div class="product-info"><h3>Collar Celeste</h3><p>Plata esterlina</p><strong>$215.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Collar Celeste">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+        <article class="product-card" data-category="aretes"><div class="product-image product-three"><span>◇</span></div><div class="product-info"><h3>Aretes Alba</h3><p>Baño de oro 18k</p><strong>$149.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Aretes Alba">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+        <article class="product-card product-extra" data-category="pulseras"><div class="product-image product-four"><span>∞</span></div><div class="product-info"><h3>Pulsera Lazo</h3><p>Plata esterlina</p><strong>$169.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Pulsera Lazo">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+        <article class="product-card product-extra" data-category="anillos"><div class="product-image product-five"><span>○</span></div><div class="product-info"><h3>Anillo Luna</h3><p>Plata y circonia</p><strong>$179.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Anillo Luna">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+        <article class="product-card product-extra" data-category="collares"><div class="product-image product-six"><span>⌄</span></div><div class="product-info"><h3>Collar Horizonte</h3><p>Baño de oro 18k</p><strong>$229.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Collar Horizonte">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+        <article class="product-card product-extra" data-category="aretes"><div class="product-image product-seven"><span>✧</span></div><div class="product-info"><h3>Aretes Estela</h3><p>Plata esterlina</p><strong>$159.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Aretes Estela">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+        <article class="product-card product-extra" data-category="pulseras"><div class="product-image product-eight"><span>◌</span></div><div class="product-info"><h3>Pulsera Siena</h3><p>Baño de oro 18k</p><strong>$195.000</strong></div><div class="product-actions"><button type="button" class="product-detail" data-product="Pulsera Siena">Ver detalle</button><a href="#contacto">Consultar</a></div></article>
+      </div>
+      <div class="catalog-more"><button class="button button-outline" type="button" id="show-more" aria-expanded="false">Ver más piezas</button></div>
+      <p class="catalog-message" role="status" aria-live="polite"></p>
     </section>
 
     <section class="categories section" id="categorias">
